@@ -1,0 +1,15 @@
+.container{
+    display: flex;
+    gap: 20px;
+    background-color: black;
+}
+
+.card{
+    background-color: black;
+    color: white;
+}
+
+.navigation{
+    display: flex;
+    gap: 20px;
+}
